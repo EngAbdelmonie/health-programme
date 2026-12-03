@@ -1,7 +1,7 @@
 // Service Worker — برنامج عبدالمنعم الاحترافي (نسخة شخصية)
 // PWA: تخزين هيكل التطبيق للعمل دون اتصال. بيانات عبدالمنعم الصحية كلها في localStorage على جهازه فقط — لا تُرسل لأي مكان.
 // طلبات خارجية (YouTube وصور مصغّراته) لا تُخزَّن أبدًا — تمر مباشرة للشبكة.
-var CACHE = 'abdelmoniem-health-v4';
+var CACHE = 'abdelmoniem-health-v5';
 var CORE = [
   './',
   './index.html',
